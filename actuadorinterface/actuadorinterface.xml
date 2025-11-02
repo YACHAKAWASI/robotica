@@ -1,0 +1,7 @@
+<library path="actuadorinterface">
+  <class name="actuadorinterface/BTS7960Actuator"
+         type="actuadorinterface::BTS7960Actuator"
+         base_class_type="hardware_interface::ActuatorInterface">
+    <description>Interfaz de hardware BTS7960 en Raspberry Pi usando pigpio.</description>
+  </class>
+</library>

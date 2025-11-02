@@ -1,0 +1,6 @@
+motor_velocity_controller:
+  ros__parameters:
+    joints: ["motor"]
+    interface_name: "velocity"
+    # Fallback para builds más viejas
+    command_interfaces: ["velocity"]

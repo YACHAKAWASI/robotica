@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>actuadorinterface</name>
+  <version>0.1.0</version>
+  <description>Interfaz de hardware ros2_control para BTS7960 en RPi4 (GPIO5,6,12).</description>
+  <maintainer email="you@example.com">you</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>hardware_interface</depend>
+  <depend>pluginlib</depend>
+  <depend>rclcpp</depend>
+  <depend>rclcpp_lifecycle</depend>
+  <depend>std_msgs</depend>
+
+  <test_depend>ament_cmake_gmock</test_depend>
+  <test_depend>hardware_interface</test_depend>
+  <test_depend>pluginlib</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+    <pluginlib plugin="${prefix}/actuadorinterface.xml"/>
+  </export>
+</package>
